@@ -1,26 +1,41 @@
-# Awesome-Employee-Directory
+<div align="center">
 
-## Top Employee Directory Ecosystem
+![Awesome Employee Directory — Curated List of SaaS Platforms & Open-Source Org Chart Projects](./assets/banner.svg)
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Org Chart Visualization, People Search & Self-Hosted Directory Platforms*  
-**Last updated: March 2026**
+<p>
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Employee Directory**. These tools help organizations map reporting lines, search for colleagues by skill or role, and visualize team structure—covering everything from polished SaaS org chart platforms with AI-powered insights to open-source generators that turn spreadsheets into interactive directories without per-seat fees.
+</div>
 
-**Examples** include BambooHR, Rippling, Workday, Deel, ChartHop, Pingboard, Organimi, Sift, TheOrg, and Slack Directory (the category leaders).
+# 🏢 Awesome Employee Directory
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted employee directories, open-source org chart generators, and community-driven people search—ideal for organizations seeking data sovereignty, avoiding per-employee SaaS fees that compound across headcount, and maintaining full control over employee data. The open-source landscape is genuinely functional: **OrgChart** converts Excel spreadsheets into interactive D3.js org charts with zero configuration , **org-chart-generator** produces enterprise-grade multi-page PDF reports with company branding , and **Team Manager Unified** brings org charts and staff directories directly into WordPress .
+**Curated List of SaaS Employee Directory Platforms, Org Chart Software & Open-Source HRIS Projects**  
+*Focused on Org Chart Visualization, People Search, Staff Directories & Self-Hosted HR Platforms*  
+**Last updated: December 2026**
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+This repository tracks notable **SaaS employee directory platforms** and **open-source GitHub projects** for **org chart visualization**, **people search**, and **staff directory management**. These tools help organizations map reporting lines, search colleagues by skill or role, and visualize team structure—covering everything from enterprise HCM suites with AI-powered people analytics to lightweight open-source org chart generators without per-seat fees.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+**Examples** include Workday, Deel, Rippling, BambooHR, ChartHop, Pingboard (Workleap), Organimi, Frappe HRMS, Horilla, and D3 Org Chart.
 
-## SaaS/Hosted Platforms
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
+
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+
+## 📊 Sector Overview & Market Dynamics
+
+The global HR and HCM software market (where employee directories and org charts are core modules) is valued at **$23.0B–$34.3B in 2026**, with standalone employee directory software representing roughly **$1.22B** and growing at ~11%–13.7% CAGR. The sector is **concentrated at the enterprise apex** (dominated by Workday, SAP SuccessFactors, and Oracle) and **highly fragmented in the SMB and mid-market**, where hundreds of cloud-native HRIS and dedicated org-chart vendors compete on pricing, UX, and integrations.
+
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | --- | --- | --- | --- | --- |
@@ -32,44 +47,62 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[Pingboard (Workleap)](https://www.pingboard.com/)** | Org chart and people directory inside the wider Workleap performance and engagement suite. | Workleap Standard: $4,999/year + $32/manager/month; Pro: $11,999/year + $32/manager/month | No self-serve free trial or free tier; gated demos and custom trials via sales | $7.5M pre-acquisition funding (Pingboard); acquired by Workleap (private) |
 | **[Organimi](https://www.organimi.com/)** | Dedicated org chart tool with flat pricing, CSV/Excel import, and Organimi AI answers. | Basic: $13/month (annual); Premium: $25/month (annual, up to 150 people charted) | Free forever for up to 25 employees (1 admin, 1 org chart); 14-day Premium trial (no card required) | ~$870K est. annual revenue (private, seed-funded) |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
-- **[OrgChart](https://pypi.org/project/orgchart/)**  
-  **The most developer-friendly open-source org chart generator with zero configuration.** **Python CLI tool** that converts Excel spreadsheets into **interactive, searchable D3.js org charts** . **Excel-driven data management**—edit in Excel, Google Sheets, or LibreOffice; no database or complex configuration . **Features**: smart search and highlighting by name, role, location, company, or department; **real-time hot reload** via Server-Sent Events when Excel changes; **multiple export formats** (SVG, PDF, JSON, CSV, Excel); **CLI data export**; **data format check** command; **zero-config startup** via `pip install orgchart` then `orgchart serve company.xlsx` . **Best for teams wanting a lightweight, Excel-driven org chart** with no database or complex setup—ideal for small organizations and quick visualization.
+- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  **Full-featured open-source HR and payroll suite with built-in employee directory and org chart.** Built on Frappe/ERPNext (Python & JavaScript), it includes employee master records, department hierarchies, interactive org charts, leave/attendance, and payroll.
 
-- **[org-chart-generator (BhavikGohil)](https://github.com/BhavikGohil/org-chart-generator)**  
-  **The most complete open-source enterprise org chart generator with multi-page PDF export.** **MIT licensed**, React Flow for interactive visualization . **Guided workflow**: company branding (logo upload, company name) → Excel import (`.xlsx`, `.xls` with No, Name, Reporting Name, Designation columns) → data validation → interactive chart → PDF preview → **high-resolution multi-page A4 landscape PDF export** . **Features**: **company branding throughout PDF**, **employee photos**, **automatic pagination**, **generation timestamp**, **manager-wise pages**, and **live chart updates** . **Best for organizations needing printable, branded org chart reports**—particularly for HR documentation, board presentations, or compliance reporting.
+- **[OrgChart (dabeng)](https://github.com/dabeng/OrgChart)** [![GitHub Stars](https://img.shields.io/github/stars/dabeng/OrgChart?style=social&color=white)](https://github.com/dabeng/OrgChart/stargazers)  
+  **Simple, direct, and popular JavaScript/jQuery org chart plugin.** Supports local/remote JSON data, drag-and-drop hierarchy editing, panning/zooming, and PNG/PDF export.
 
-- **[Team Manager Unified](https://wordpress.org/plugins/team-manager-unified/)**  
-  **The most complete open-source org chart and staff directory for WordPress.** **WordPress 6.3+, PHP 7.4+** . **Organizational management**: unlimited office branches, nested departments with designated leads, multi-role positions, social channels, direct manager links, and WordPress user account binding . **Interactive org charts** via `[team_manager_unified_org_chart]` shortcode with **Structural mode** (Branch → Department → Staff) or **Manager Reporting mode** (CEO → Managers → Direct Reports), live search, branch filters, collapsible branches, and **client-side SVG/PNG export** . **11 built-in display templates** with 4-level resolution cascade; **3 native Gutenberg blocks**, **3 Elementor widgets**, and **Schema.org JSON-LD** for structured data . **Best for organizations already on WordPress** wanting an integrated org chart and staff directory without a separate platform.
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+  **Modern open-source HRMS (Django/Python) with employee directory, org chart, and onboarding.** Covers employee profiles, reporting structures, attendance, recruitment, and asset management.
 
-- **[whoare](https://pkg.go.dev/github.com/patricksferraz/whoare)**  
-  **Modern open-source employee management system with search and skill tracking.** **Go, Fiber framework** . **Features**: employee search and discovery, profile management, **skill tracking**, secure authentication, responsive web interface, **Docker and Kubernetes support** . **Best for developers wanting a lightweight, Go-based employee directory** with skill tracking—not an org chart tool, but a searchable people directory foundation.
+- **[D3 Org Chart (bumbeishvili)](https://github.com/bumbeishvili/org-chart)** [![GitHub Stars](https://img.shields.io/github/stars/bumbeishvili/org-chart?style=social&color=white)](https://github.com/bumbeishvili/org-chart/stargazers)  
+  **Highly customizable D3.js organizational chart library.** Ideal for rendering large, interactive, responsive company trees with custom HTML/SVG node templates, search, and expand/collapse.
 
-- **[Employee Directory (johnprince21)](https://github.com/johnprince21/Employee-Directory)**  
-  **Simple, client-side employee directory web application.** **HTML5, CSS3, JavaScript (ES6+), FreeMarker templates** . **Features**: add/edit/delete employees via modal form, **search** by first name, last name, or email, **filter** by department and role, **sort** by name or department, **pagination** with page size selector, **localStorage persistence**, and **responsive design** . **Best as a lightweight reference implementation** for a simple employee directory—not production-grade, but useful for learning CRUD patterns and localStorage persistence.
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  **Established open-source HRIS (PHP/Symfony/Vue) with a comprehensive employee directory.** Includes Personnel Information Management (PIM), reporting lines, leave, and performance modules.
 
-### Additional Strong Open-Source Options
+- **[org-chart-generator (BhavikGohil)](https://github.com/BhavikGohil/org-chart-generator)** [![GitHub Stars](https://img.shields.io/github/stars/BhavikGohil/org-chart-generator?style=social&color=white)](https://github.com/BhavikGohil/org-chart-generator/stargazers)  
+  **Open-source enterprise org chart generator with multi-page PDF export.** MIT licensed, React Flow for interactive visualization, Excel import, company branding, and high-resolution A4 landscape PDF reports.
 
-- **OrgChartIQ Pro** — **AI-powered org chart tool** at **$228/year** for 10 people (annual), the cheapest AI tier in the category . **Organimi Premium at $300/year** for up to 150 people charted . **Best for small businesses** wanting AI org chart features at a low flat price.
-- **Employee Directory (localStorage)** — **Client-side-only employee directory** with search, filter, sort, and pagination—no backend required . **Best for prototyping** or small teams needing a simple browser-based directory.
+- **[whoare (patricksferraz)](https://github.com/patricksferraz/whoare)** [![GitHub Stars](https://img.shields.io/github/stars/patricksferraz/whoare?style=social&color=white)](https://github.com/patricksferraz/whoare/stargazers)  
+  **Lightweight Go (Fiber) employee management system with search and skill tracking.** Includes employee discovery, profile management, authentication, and Docker/Kubernetes support.
 
-**Frameworks for building custom systems**: Choose **OrgChart** for Excel-driven interactive charts with zero configuration , **org-chart-generator** for branded multi-page PDF reports , or **Team Manager Unified** for a WordPress-integrated org chart and staff directory . For a lightweight searchable directory with skill tracking, **whoare** provides a Go-based foundation .
+- **[Employee Directory (johnprince21)](https://github.com/johnprince21/Employee-Directory)** [![GitHub Stars](https://img.shields.io/github/stars/johnprince21/Employee-Directory?style=social&color=white)](https://github.com/johnprince21/Employee-Directory/stargazers)  
+  **Simple, client-side employee directory web application.** Built with HTML5, CSS3, ES6+, and FreeMarker templates with search, department/role filters, sorting, pagination, and `localStorage` persistence.
 
-## How to Contribute
+### 📦 Other Open-Source Packages (PyPI & WordPress)
+
+- **[OrgChart (PyPI)](https://pypi.org/project/orgchart/)** — Python CLI tool that converts Excel spreadsheets into interactive, searchable D3.js org charts with zero configuration, hot reload, and SVG/PDF/JSON/CSV export.
+- **[Team Manager Unified (WordPress)](https://wordpress.org/plugins/team-manager-unified/)** — Complete open-source org chart and staff directory plugin for WordPress 6.3+ with Gutenberg blocks, Elementor widgets, and Schema.org JSON-LD.
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+4. Submit a PR with a short explanation.
 
-Star the repo if you find it useful!
-
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Employee directory platforms handle sensitive employee PII including names, roles, contact details, and reporting relationships; enforce access controls and compliance with applicable data protection regulations.
-- **Pricing models in this category have hidden traps.** **ChartHop's $5 entry price is real but misleading**—a 300-employee org with Core+HRIS pays $32,400/year, and everything bundle is $97,200/year . **Pingboard's $4,999 floor before manager fees** makes it steep for a chart alone—it suits companies buying the whole Workleap suite . **Workday implementation costs often equal or exceed first-year subscription** . **Organimi's flat pricing makes per-employee pricing look silly**—at 800 people, ChartHop Core costs $48,000/year while Organimi Premium is $300/year . **Open-source options are genuinely functional**: OrgChart converts Excel to interactive charts with zero configuration , org-chart-generator produces branded multi-page PDF reports , and Team Manager Unified brings org charts to WordPress . **Validate whether you need a dedicated chart (Organimi, OrgChart), a full HRIS with directory (BambooHR, Rippling), or a people analytics platform (ChartHop)** before committing.
+- Pricing and market figures are based on publicly available information and may change over time.
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Employee-Directory&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Employee-Directory&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for visiting **Awesome Employee Directory**! If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your HR, People Ops, or engineering team
+
+[![Buy Me A Coffee / Sponsor](https://img.shields.io/badge/Sponsor%20%2F%20Buy%20Me%20a%20Coffee-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/ishandutta2007)
 
 ---
 
