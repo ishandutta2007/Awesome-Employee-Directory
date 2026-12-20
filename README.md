@@ -49,28 +49,28 @@ The global HR and HCM software market (where employee directories and org charts
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   **Full-featured open-source HR and payroll suite with built-in employee directory and org chart.** Built on Frappe/ERPNext (Python & JavaScript), it includes employee master records, department hierarchies, interactive org charts, leave/attendance, and payroll.
 
-- **[OrgChart (dabeng)](https://github.com/dabeng/OrgChart)** [![GitHub Stars](https://img.shields.io/github/stars/dabeng/OrgChart?style=social&color=white)](https://github.com/dabeng/OrgChart/stargazers)  
+- **[OrgChart (dabeng)](https://github.com/dabeng/OrgChart)** [![GitHub_Stars](https://img.shields.io/github/stars/dabeng/OrgChart?style=social&color=white)](https://github.com/dabeng/OrgChart/stargazers)  
   **Simple, direct, and popular JavaScript/jQuery org chart plugin.** Supports local/remote JSON data, drag-and-drop hierarchy editing, panning/zooming, and PNG/PDF export.
 
-- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   **Modern open-source HRMS (Django/Python) with employee directory, org chart, and onboarding.** Covers employee profiles, reporting structures, attendance, recruitment, and asset management.
 
-- **[D3 Org Chart (bumbeishvili)](https://github.com/bumbeishvili/org-chart)** [![GitHub Stars](https://img.shields.io/github/stars/bumbeishvili/org-chart?style=social&color=white)](https://github.com/bumbeishvili/org-chart/stargazers)  
+- **[D3 Org Chart (bumbeishvili)](https://github.com/bumbeishvili/org-chart)** [![GitHub_Stars](https://img.shields.io/github/stars/bumbeishvili/org-chart?style=social&color=white)](https://github.com/bumbeishvili/org-chart/stargazers)  
   **Highly customizable D3.js organizational chart library.** Ideal for rendering large, interactive, responsive company trees with custom HTML/SVG node templates, search, and expand/collapse.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   **Established open-source HRIS (PHP/Symfony/Vue) with a comprehensive employee directory.** Includes Personnel Information Management (PIM), reporting lines, leave, and performance modules.
 
-- **[org-chart-generator (BhavikGohil)](https://github.com/BhavikGohil/org-chart-generator)** [![GitHub Stars](https://img.shields.io/github/stars/BhavikGohil/org-chart-generator?style=social&color=white)](https://github.com/BhavikGohil/org-chart-generator/stargazers)  
+- **[org-chart-generator (BhavikGohil)](https://github.com/BhavikGohil/org-chart-generator)** [![GitHub_Stars](https://img.shields.io/github/stars/BhavikGohil/org-chart-generator?style=social&color=white)](https://github.com/BhavikGohil/org-chart-generator/stargazers)  
   **Open-source enterprise org chart generator with multi-page PDF export.** MIT licensed, React Flow for interactive visualization, Excel import, company branding, and high-resolution A4 landscape PDF reports.
 
-- **[whoare (patricksferraz)](https://github.com/patricksferraz/whoare)** [![GitHub Stars](https://img.shields.io/github/stars/patricksferraz/whoare?style=social&color=white)](https://github.com/patricksferraz/whoare/stargazers)  
+- **[whoare (patricksferraz)](https://github.com/patricksferraz/whoare)** [![GitHub_Stars](https://img.shields.io/github/stars/patricksferraz/whoare?style=social&color=white)](https://github.com/patricksferraz/whoare/stargazers)  
   **Lightweight Go (Fiber) employee management system with search and skill tracking.** Includes employee discovery, profile management, authentication, and Docker/Kubernetes support.
 
-- **[Employee Directory (johnprince21)](https://github.com/johnprince21/Employee-Directory)** [![GitHub Stars](https://img.shields.io/github/stars/johnprince21/Employee-Directory?style=social&color=white)](https://github.com/johnprince21/Employee-Directory/stargazers)  
+- **[Employee Directory (johnprince21)](https://github.com/johnprince21/Employee-Directory)** [![GitHub_Stars](https://img.shields.io/github/stars/johnprince21/Employee-Directory?style=social&color=white)](https://github.com/johnprince21/Employee-Directory/stargazers)  
   **Simple, client-side employee directory web application.** Built with HTML5, CSS3, ES6+, and FreeMarker templates with search, department/role filters, sorting, pagination, and `localStorage` persistence.
 
 ### 📦 Other Open-Source Packages (PyPI & WordPress)
