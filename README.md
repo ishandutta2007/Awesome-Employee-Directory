@@ -1,6 +1,6 @@
 # Awesome-Employee-Directory
 
-# Top Employee Directory Ecosystem
+## Top Employee Directory Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Org Chart Visualization, People Search & Self-Hosted Directory Platforms*  
